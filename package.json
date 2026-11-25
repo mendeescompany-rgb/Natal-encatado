@@ -1,0 +1,14 @@
+{
+  "name": "natal-encantado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Loja virtual Natal Encantado",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
