@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123b2b">
+  <title>Natal Encantado | O encanto do Natal começa aqui</title>
+  <meta name="description" content="Árvores de Natal para deixar sua casa ainda mais especial.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">✦</span><span>Natal <b>Encantado</b><small>O encanto do Natal começa aqui</small></span></a>
+  <a class="cart-link" href="#produtos">Ver produtos <span>🎄</span></a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">A magia mora nos detalhes</p>
+      <h1>Um Natal ainda mais <em>especial</em>.</h1>
+      <p>Encontre a árvore perfeita para celebrar momentos inesquecíveis com quem você ama.</p>
+      <a class="primary-btn" href="#produtos">Escolher minha árvore</a>
+    </div>
+    <div class="hero-art" aria-label="Decoração natalina"><div class="glow"></div><div class="tree">✦<br>🎄<br>✦</div><span class="ornament o1">●</span><span class="ornament o2">●</span><span class="ornament o3">●</span></div>
+  </section>
+
+  <section class="section" id="produtos">
+    <div class="section-heading"><p class="eyebrow">Nossa coleção</p><h2>Escolha o tamanho ideal</h2><p>Um toque de encanto para cada cantinho.</p></div>
+    <div class="products">
+      <article class="product-card">
+        <div class="product-image small-tree"><span>🎄</span><small>Para espaços aconchegantes</small></div>
+        <div class="product-info"><span class="tag">Pequena · 60 cm a 1,20 m</span><h3>Árvore de Natal Pequena</h3><p>Charme e espírito natalino em qualquer ambiente.</p><div class="buy-row"><strong>R$ 89,99</strong><button onclick="addToCart('pequena')">Adicionar</button></div></div>
+      </article>
+      <article class="product-card featured">
+        <div class="product-image medium-tree"><span>🎄</span><small>O equilíbrio perfeito</small></div>
+        <div class="product-info"><span class="tag">Média · 1,50 m a 1,80 m</span><h3>Árvore de Natal Média</h3><p>Presença especial para reunir a família.</p><div class="buy-row"><strong>R$ 99,99</strong><button onclick="addToCart('media')">Adicionar</button></div></div>
+      </article>
+      <article class="product-card">
+        <div class="product-image large-tree"><span>🎄</span><small>Para grandes celebrações</small></div>
+        <div class="product-info"><span class="tag">Grande · 2,10 m a 3 m</span><h3>Árvore de Natal Grande</h3><p>Transforme sua casa no cenário do Natal.</p><div class="buy-row"><strong>R$ 149,99</strong><button onclick="addToCart('grande')">Adicionar</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="checkout-section" id="pedido">
+    <div class="checkout-intro"><p class="eyebrow">Seu pedido</p><h2>Prepare seu Natal</h2><p>Adicione seus produtos e preencha os dados para gerar seu PIX.</p><div class="trust">🔒 Pagamento via PIX pelo Mercado Pago</div></div>
+    <div class="checkout-card">
+      <h3>Sua sacola</h3><div id="cart-items" class="cart-items"><p class="empty">Sua sacola está vazia.</p></div>
+      <div class="total"><span>Total</span><strong id="total">R$ 0,00</strong></div>
+      <form id="checkout-form">
+        <h3>Dados para entrega</h3>
+        <label>Nome completo<input name="name" required autocomplete="name" placeholder="Seu nome"></label>
+        <label>E-mail<input name="email" type="email" required autocomplete="email" placeholder="voce@email.com"></label>
+        <label>Telefone<input name="phone" required autocomplete="tel" placeholder="(00) 00000-0000"></label>
+        <label>Endereço completo<input name="address" required autocomplete="street-address" placeholder="Rua, número, bairro, cidade e CEP"></label>
+        <p class="shipping-note">O valor e a disponibilidade da entrega serão combinados antes da confirmação do envio.</p>
+        <button class="pay-btn" type="submit" id="pay-button">Gerar PIX com Mercado Pago</button>
+      </form>
+      <div id="payment-result" class="payment-result" hidden></div>
+    </div>
+  </section>
+</main>
+<footer><div class="brand footer-brand">✦ Natal <b>Encantado</b></div><p>Que a magia do Natal esteja presente em cada momento.</p><small>© <span id="year"></span> Natal Encantado</small></footer>
+<script src="/app.js"></script>
+</body></html>
